@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_connect" android:title="Connect"
+        android:icon="@android:drawable/ic_menu_manage" />
+    <item android:id="@+id/nav_read" android:title="Read"
+        android:icon="@android:drawable/ic_menu_view" />
+    <item android:id="@+id/nav_write" android:title="Write"
+        android:icon="@android:drawable/ic_menu_edit" />
+    <item android:id="@+id/nav_dashboard" android:title="Dashboard"
+        android:icon="@android:drawable/ic_menu_recent_history" />
+</menu>

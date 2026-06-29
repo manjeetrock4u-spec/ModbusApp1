@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Matches common USB-to-RS485 chips: CP210x, CH34x, FTDI FT232 -->
+<resources>
+    <usb-device vendor-id="4292" />  <!-- Silicon Labs CP210x -->
+    <usb-device vendor-id="6790" />  <!-- CH340/CH341 -->
+    <usb-device vendor-id="1027" />  <!-- FTDI FT232 -->
+    <usb-device vendor-id="1659" />  <!-- Prolific PL2303 -->
+</resources>
